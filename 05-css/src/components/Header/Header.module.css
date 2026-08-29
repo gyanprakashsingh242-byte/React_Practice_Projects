@@ -1,0 +1,14 @@
+
+.header{
+    background-color:lightseagreen;
+    padding: 10px 20px;
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.btn{
+    background-color: yellow;
+    width: fit-content;
+}
